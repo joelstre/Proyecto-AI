@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Asistente de Productividad</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Overlay para solicitar nombre y apellido -->
+    <div id="userOverlay" class="overlay">
+      <div class="overlay-content">
+        <h2>Bienvenido</h2>
+        <p>Por favor, ingresa tu nombre y apellido para comenzar:</p>
+        <input
+          type="text"
+          id="fullNameInput"
+          placeholder="Nombre y apellido"
+          autocomplete="off"
+        />
+        <button id="startBtn">Comenzar</button>
+        <div id="overlayError" class="error-text"></div>
+      </div>
+    </div>
+
+    <!-- Contenedor principal de la app -->
+    <div class="app-container">
+      <h1>Asistente Inteligente de Productividad Personal</h1>
+
+      <div class="controls">
+        <label for="mode">Modo:</label>
+        <select id="mode">
+          <option value="organizar_semana">Organizar semana</option>
+          <option value="plan_diario">Plan diario</option>
+          <option value="resumen_texto">Resumen de texto</option>
+          <option value="consejos_habitos">
+            Consejos de hábitos y productividad
+          </option>
+        </select>
+      </div>
+
+      <div id="chat" class="chat-window">
+        <!-- Aquí se inyectan los mensajes de usuario y asistente -->
+      </div>
+
+      <div id="status" class="status"></div>
+
+      <div class="input-area">
+        <textarea
+          id="messageInput"
+          placeholder="Escribe tus tareas, metas o pega tu texto aquí..."
+        ></textarea>
+        <button id="sendBtn">Enviar</button>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
